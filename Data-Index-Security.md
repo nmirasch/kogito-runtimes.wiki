@@ -6,7 +6,7 @@ where these tokens are issued by OpenId Connect and OAuth 2.0 compliant Authoriz
 The OpenID Connect extension allows you to define the adapter configuration using the application.properties file
 which should be located at the src/main/resources directory.
 
-## Enabling security.
+## Enabling security
 
 The Data Index Service has defined a quarkus profile to encapsulate the security configuration. In means that if the
 service requires enable security it have to be started adding the  -Dquarkus.profile=keycloak.
