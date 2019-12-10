@@ -40,7 +40,7 @@ the Keycloak realm.
 
 *quarkus.oidc.credentials.secret*: The client secret
 
-For more info please visit: [configuring-openid-connect-adapter](https://quarkus.io/guides/security-openid-connect#configuring-using-the-application-properties-file)
+For more info please visit: [configuring-openid-connect-adapter window="_blank"](https://quarkus.io/guides/security-openid-connect#configuring-using-the-application-properties-file)
 
 Now is time to configure which resources are exposed and what are the required permissions
 This default configuration explains that only users with role confidential can access to /graphql endpoint
