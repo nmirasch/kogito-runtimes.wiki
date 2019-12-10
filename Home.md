@@ -45,7 +45,7 @@ For more info please visit: https://quarkus.io/guides/security-openid-connect#co
 Now is time to configure which resources are exposed and what are the required permissions
 This default configuration explains that only users with role confidential can access to /graphql endpoint
 
-For more info please visit: https://quarkus.io/guides/security#authorization-of-web-endpoints-using-configuration[Authorization of Web Endpoints using configuration]
+For more info please visit: [Authorization of Web Endpoints using configuration](https://quarkus.io/guides/security#authorization-of-web-endpoints-using-configuration)
 
 
 NOTE: When security is enabled, the GraphiQL UI is unavailable regarding the openid connection is configured as a service (quarkus.oidc.application-type=service)
