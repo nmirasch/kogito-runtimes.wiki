@@ -22,7 +22,7 @@
      </li>
      <li><a href="https://github.com/kiegroup/kogito-runtimes/wiki/Data-Index-Service">Data Index Service</a>
         <ul>
-            <li><a href="/Data-Index-Security">Security</a>
+            <li><a href="https://github.com/kiegroup/kogito-runtimes/wiki/Data-Index-Security">Security</a>
             </li>
         </ul>
      </li>
