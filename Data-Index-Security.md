@@ -43,7 +43,7 @@ the Keycloak realm.
 For more info please visit: [configuring-openid-connect-adapter](https://quarkus.io/guides/security-openid-connect#configuring-using-the-application-properties-file)
 
 Now is time to configure which resources are exposed and what are the required permissions
-This default configuration explains that only users with role confidential can access to /graphql endpoint
+This default configuration explains that only users with role 'confidential' can access to /graphql endpoint
 
 For more info please visit: [Authorization of Web Endpoints using configuration](https://quarkus.io/guides/security#authorization-of-web-endpoints-using-configuration)
 
