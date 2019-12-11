@@ -29,7 +29,7 @@ mvn clean compile quarkus:dev  -Dquarkus.profile=keycloak -Dkogito.protobuf.fold
 %keycloak.quarkus.http.auth.permission.roles1.policy=role-policy1
 ```
 
-Once the OIDC is enabled, the application needs to know to be able to authenticate the users and load their credentials:
+Once the OIDC is enabled, the application needs to know some information to be able to authenticate the users and load their credentials:
 
 *quarkus.oidc.auth-server-url* : The base URL of the OpenID Connect (OIDC) server, for example, 'https://host:port/auth'. All
 the other OIDC server page and service URLs are derived from this URL. Note if you work with Keycloak OIDC server, make sure
@@ -48,7 +48,7 @@ This default configuration explains that only users with role confidential can a
 For more info please visit: [Authorization of Web Endpoints using configuration](https://quarkus.io/guides/security#authorization-of-web-endpoints-using-configuration)
 
 
-NOTE: When security is enabled, the GraphiQL UI is unavailable regarding the openid connection is configured as a service (quarkus.oidc.application-type=service)
+NOTE: When security is enabled, the GraphiQL UI is unavailable regarding the OpenId connection is configured as a service (quarkus.oidc.application-type=service)
 consuming bearer tokens and not allowing token generation that would need to be configured as web-app (quarkus.oidc.application-type=web-app)
 
 
