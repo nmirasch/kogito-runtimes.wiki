@@ -1,4 +1,3 @@
-
 Data index service can use quarkus OpenID Connect Adapter to enable security using bearer token authorization,
 where these tokens are issued by OpenId Connect and OAuth 2.0 compliant Authorization Servers such as Keycloak.
 
